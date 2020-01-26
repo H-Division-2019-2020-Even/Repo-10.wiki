@@ -1,0 +1,45 @@
+4. What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
+• Main component 
+
+|S no.|Component|Description|
+|--|--|--|
+|1.| Arduino Mega 2560|It is used to program the bot|
+|2.| 30 rpm dc motor|It is used for the movement of bots|
+|3. |2-way relay|It is used to control DC motor|
+|4.| Bluetooth|It is used to control the bot via mobile|
+|5.| Ultrasonic sensor|It is used to detect obstacles.|
+|6.| Male-female wires|Connect Arduino to other components.|
+|7. |Male-Male wires|Connect Arduino to other components.|
+|8.| IR sensor|It is used for path detection.|
+|9.| Breadboard|It is used to establish an extra required connection.|
+|10.| 12V battery|It is used for power supply.|
+
+• Subcomponent
+
+|S no.|Component|Description|
+|--|--|--|
+|1.| Conveyor belt|For serving food.|
+|2.| Foam sheet|For Body design|
+|3.| Nuts-Bolts|For perfect joints.|
+|4. |Hinges|For easy movement of corners.|
+
+5. Make sure that the information you collect is recent enough.
+The information is based on 2018-2019
+
+8.Calculate cost estimation for the existing solution
+
+|Name of the component|Required|Cost|
+|--|--|--|
+|Arduino mega 2560 |01| 900|
+|30 rpm dc motor| 04| 420|
+|2-way relay |04 |280|
+|Bluetooth |01| 180|
+|Ultrasonic sensor |03| 125|
+|Male-Male wires |10 |20|
+|Male-female wires |10 |20|
+|IR sensor |01 |45|
+|Breadboard |01 |50|
+|12V Battery |01 |500|
+|Total| |2540|
+
+
