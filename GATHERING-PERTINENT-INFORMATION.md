@@ -13,6 +13,7 @@ Robot Ginger is powered with swarm intelligence, speech recognition, natural lan
 zume Pizza uses robotics and artificial intelligence to make pizza more quickly. Machines press mounds of dough, squirt and spread sauce, and lift pizzas in and out of the oven, in a fraction of the time it would take human workers to do the same.
 
 4. What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
+
 • Main component 
 
 |S no.|Component|Description|
