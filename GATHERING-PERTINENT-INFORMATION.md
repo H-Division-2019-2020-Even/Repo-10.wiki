@@ -10,7 +10,9 @@ zume Pizza uses robotics and artificial intelligence to make pizza more quickly.
 * WILKINSON BAKING COMPANY:
 
  Wilikinson's baking company is turning the ancient art of bread making into a robot-automated process. Despite its small footprint, the company's BreadBot does the work of a full bakery. Using a mix of dry ingredients, the machine blends, prepares and cooks the dough. Intended for grocery stores, the BreadBot provides customers with freshly baked bread that’s prepared on site.
-* 
+* BRIGGO:
+
+Briggo is a mini cafe run by robot baristas. Here's how it works: customers order coffee and various coffee-based drinks via app or using tablets at Briggo’s "Coffee Haus" kiosks, where the drinks are made entirely by machine. When orders are ready, it's just a matter of tapping a button, grabbing your beverage and sipping.
 
 4. What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
 
