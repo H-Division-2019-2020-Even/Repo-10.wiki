@@ -1,7 +1,5 @@
-2.And the existing solutions to the problems.
- * BLENDID:
-Blendid’s robotic smoothie making booth dubbed “CHEF B”,lets customer choose what kind of smoothies they want and uses mechanical arm to dispense ingredients,blend them,pour the resulting concoction into a cup and serve it up. 
-* SPYCE:
+2.What are the existing solutions to the problems?
+ * SPYCE:
 Spyce prepares fast casual “bowled” meals in its robotic kitchen .After the customer  select the menu ,robots portion out and dispense the ingredients into robo-works,which cooks the food in three minutes or less.  
 * FOOD SERVING BOT IN NEPAL:
  NAULO:
@@ -11,6 +9,9 @@ Robot Ginger is powered with swarm intelligence, speech recognition, natural lan
  ![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/zumepizza.jpg)
 
 zume Pizza uses robotics and artificial intelligence to make pizza more quickly. Machines press mounds of dough, squirt and spread sauce, and lift pizzas in and out of the oven, in a fraction of the time it would take human workers to do the same.
+* WILKINSON BAKING COMPANY:
+
+ Wilikinson's baking company is turning the ancient art of bread making into a robot-automated process. Despite its small footprint, the company's BreadBot does the work of a full bakery. Using a mix of dry ingredients, the machine blends, prepares and cooks the dough. Intended for grocery stores, the BreadBot provides customers with freshly baked bread that’s prepared on site.
 
 4. What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
 
