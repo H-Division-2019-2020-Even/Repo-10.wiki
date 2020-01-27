@@ -1,3 +1,8 @@
+1.What kind of information sources are to be searched?
+The information sources to be searched are:
+* A website named instructable.com
+
+
 2.What are the existing solutions to the problems?
 * FOOD SERVING BOT IN NEPAL:
  NAULO:
