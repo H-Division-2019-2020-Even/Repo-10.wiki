@@ -1,6 +1,4 @@
 2.What are the existing solutions to the problems?
- * SPYCE:
-Spyce prepares fast casual “bowled” meals in its robotic kitchen .After the customer  select the menu ,robots portion out and dispense the ingredients into robo-works,which cooks the food in three minutes or less.  
 * FOOD SERVING BOT IN NEPAL:
  NAULO:
 The restaurant has a menu implanted in digital screens on tables from where orders can be placed directly to the kitchen. After the dishes are ready, the robots collect them from the kitchen counter and serve the customers. 
@@ -12,6 +10,7 @@ zume Pizza uses robotics and artificial intelligence to make pizza more quickly.
 * WILKINSON BAKING COMPANY:
 
  Wilikinson's baking company is turning the ancient art of bread making into a robot-automated process. Despite its small footprint, the company's BreadBot does the work of a full bakery. Using a mix of dry ingredients, the machine blends, prepares and cooks the dough. Intended for grocery stores, the BreadBot provides customers with freshly baked bread that’s prepared on site.
+* 
 
 4. What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
 
