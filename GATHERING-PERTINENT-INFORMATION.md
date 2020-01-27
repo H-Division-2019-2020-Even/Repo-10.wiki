@@ -8,7 +8,7 @@ Robot Ginger is powered with swarm intelligence, speech recognition, natural lan
 
 zume Pizza uses robotics and artificial intelligence to make pizza more quickly. Machines press mounds of dough, squirt and spread sauce, and lift pizzas in and out of the oven, in a fraction of the time it would take human workers to do the same.
 * WILKINSON BAKING COMPANY:
-
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/bakingcomapny.jpeg)
  Wilikinson's baking company is turning the ancient art of bread making into a robot-automated process. Despite its small footprint, the company's BreadBot does the work of a full bakery. Using a mix of dry ingredients, the machine blends, prepares and cooks the dough. Intended for grocery stores, the BreadBot provides customers with freshly baked bread that’s prepared on site.
 * BRIGGO:
 ![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/Briggo-coffee-robot.jpg)
