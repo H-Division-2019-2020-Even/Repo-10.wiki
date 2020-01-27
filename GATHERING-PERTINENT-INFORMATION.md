@@ -1,6 +1,7 @@
 2.What are the existing solutions to the problems?
 * FOOD SERVING BOT IN NEPAL:
  NAULO:
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/naulo.jpg)
 The restaurant has a menu implanted in digital screens on tables from where orders can be placed directly to the kitchen. After the dishes are ready, the robots collect them from the kitchen counter and serve the customers. 
 Robot Ginger is powered with swarm intelligence, speech recognition, natural language processing, auto-dock ability, among others. The robot also cracks jokes and answers basic IQ questions in both English and Nepali.
 * ZUME's PIZZA BOT:
