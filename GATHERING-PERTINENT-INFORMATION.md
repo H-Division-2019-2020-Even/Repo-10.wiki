@@ -2,6 +2,7 @@
 * FOOD SERVING BOT IN NEPAL:
  NAULO:
 ![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/naulo.jpg)
+
 The restaurant has a menu implanted in digital screens on tables from where orders can be placed directly to the kitchen. After the dishes are ready, the robots collect them from the kitchen counter and serve the customers. 
 Robot Ginger is powered with swarm intelligence, speech recognition, natural language processing, auto-dock ability, among others. The robot also cracks jokes and answers basic IQ questions in both English and Nepali.
 * ZUME's PIZZA BOT:
@@ -10,9 +11,11 @@ Robot Ginger is powered with swarm intelligence, speech recognition, natural lan
 zume Pizza uses robotics and artificial intelligence to make pizza more quickly. Machines press mounds of dough, squirt and spread sauce, and lift pizzas in and out of the oven, in a fraction of the time it would take human workers to do the same.
 * WILKINSON BAKING COMPANY:
 ![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/bakingcomapny.jpeg)
+
  Wilikinson's baking company is turning the ancient art of bread making into a robot-automated process. Despite its small footprint, the company's BreadBot does the work of a full bakery. Using a mix of dry ingredients, the machine blends, prepares and cooks the dough. Intended for grocery stores, the BreadBot provides customers with freshly baked bread that’s prepared on site.
 * BRIGGO:
 ![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/Briggo-coffee-robot.jpg)
+
 Briggo is a mini cafe run by robot baristas. Here's how it works: customers order coffee and various coffee-based drinks via app or using tablets at Briggo’s "Coffee Haus" kiosks, where the drinks are made entirely by machine. When orders are ready, it's just a matter of tapping a button, grabbing your beverage and sipping.
 
 4. What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
