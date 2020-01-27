@@ -1,7 +1,7 @@
 1.What kind of information sources are to be searched?
 The information sources to be searched are:
 * A website named instructable.com
-
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/WhatsApp%20Image%202020-01-27%20at%204.56.44%20PM.jpeg)
 
 2.What are the existing solutions to the problems?
 * FOOD SERVING BOT IN NEPAL:
