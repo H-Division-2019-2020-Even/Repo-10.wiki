@@ -1,3 +1,15 @@
+2.And the existing solutions to the problems.
+BLENDID:
+Blendid’s robotic smoothie making booth dubbed “CHEF B”,lets customer choose what kind of smoothies they want and uses mechanical arm to dispense ingredients,blend them,pour the resulting concoction into a cup and serve it up. 
+SPYCE:
+Spyce prepares fast casual “bowled” meals in its robotic kitchen .After the customer  select the menu ,robots portion out and dispense the ingredients into robo-works,which cooks the food in three minutes or less.  
+FOOD SERVING BOT IN NEPAL:
+NAULO:
+The restaurant has a menu implanted in digital screens on tables from where orders can be placed directly to the kitchen. After the dishes are ready, the robots collect them from the kitchen counter and serve the customers. 
+Robot Ginger is powered with swarm intelligence, speech recognition, natural language processing, auto-dock ability, among others. The robot also cracks jokes and answers basic IQ questions in both English and Nepali.
+ZUME's PIZZA BOT:
+ Zume Pizza uses robotics and artificial intelligence to make pizza more quickly. Machines press mounds of dough, squirt and spread sauce, and lift pizzas in and out of the oven, in a fraction of the time it would take human workers to do the same.
+
 4. What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
 • Main component 
 
