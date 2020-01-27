@@ -3,8 +3,8 @@
 Blendid’s robotic smoothie making booth dubbed “CHEF B”,lets customer choose what kind of smoothies they want and uses mechanical arm to dispense ingredients,blend them,pour the resulting concoction into a cup and serve it up. 
 * SPYCE:
 Spyce prepares fast casual “bowled” meals in its robotic kitchen .After the customer  select the menu ,robots portion out and dispense the ingredients into robo-works,which cooks the food in three minutes or less.  
-FOOD SERVING BOT IN NEPAL:
-* NAULO:
+* FOOD SERVING BOT IN NEPAL:
+ NAULO:
 The restaurant has a menu implanted in digital screens on tables from where orders can be placed directly to the kitchen. After the dishes are ready, the robots collect them from the kitchen counter and serve the customers. 
 Robot Ginger is powered with swarm intelligence, speech recognition, natural language processing, auto-dock ability, among others. The robot also cracks jokes and answers basic IQ questions in both English and Nepali.
 * ZUME's PIZZA BOT:
