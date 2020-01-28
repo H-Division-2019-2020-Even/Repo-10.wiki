@@ -1,11 +1,11 @@
-* Establish Functions.
-1.Store roti
-2.Sense plate
-
-
-
- 
-
-
-
-
+1. Establish Functions.
+* Store roti
+* Sense plate
+* Receive data
+* Dispense roti
+* Sense roti
+* Alert user
+* Provide options in roti
+* Store butter
+* Dispense butter
+* Rotate the roti holder when user command's for butter roti
