@@ -7,7 +7,7 @@ The information sources to be searched are:
 
 * YOUTUBE VEDIOS:
 ![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/WhatsApp%20Image%202020-01-28%20at%209.06.29%20PM.jpeg)
-The above you tube vedio shows a simple diy which demonstrates the use of aurdino in making a Bot.
+The above you tube vedio shows a simple diy which demonstrates the use of arduino in making a Bot.
 
 2.What are the existing solutions to the problems?
 * FOOD SERVING BOT IN NEPAL:
