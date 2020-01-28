@@ -9,3 +9,6 @@
 * Store butter
 * Dispense butter
 * Rotate the roti holder when user command's for butter roti
+
+2.Function Tree.
+
