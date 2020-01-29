@@ -14,7 +14,7 @@
 ![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/EXPO2_00final.png)
 
 3.Functional Clustering.
-
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/cluster%20final.png)
 
 4.SUB SYSTEMS IDENTIFIED:
 * 1:Roti handling unit.
