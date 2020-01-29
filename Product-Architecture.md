@@ -11,10 +11,10 @@
 * Rotate the roti holder when user command's for butter roti
 
 2.FUNCTION TREE:
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/EXPO2_00final.png)
 
-![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/EXPO2_00.png)
 3.Functional Clustering.
-![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/cluster.png)
+
 
 4.SUB SYSTEMS IDENTIFIED:
 * 1:Roti handling unit.
