@@ -58,6 +58,14 @@ Briggo is a mini cafe run by robot baristas. Here's how it works: customers orde
 5. Make sure that the information you collect is recent enough.
 The information is based on 2018-2019
 
+6.What direct solutions are available for the need statements given for you ?List all those solutions with images and brief description with proper citation.
+
+https://m.economictimes.com/magazines/panache/watch-robots-serve-food-at-this-hyderabad-restaurant/videoshow/67915877.cms
+If you're to indulge in the yummiest dishes, then Chennai's Robot restuarant is just the place.  Well, because at this restaurant foods are served by robots!
+
+Robot, previously known as MOMO, is a restaurant in Chennai's Old Mahabalipuram Road, and serves delicious Thai and Chinese food. An NDTV report reveals that the restaurant has four robot waiters or servers, who bring food to the customers' tables. The restaurant, founded by Venkatesh Rajendran and Karthik Kannan, has a unique order system.
+
+ 
 8.Calculate cost estimation for the existing solution
 
 |Name of the component|Required|Cost|
