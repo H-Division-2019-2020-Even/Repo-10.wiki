@@ -12,7 +12,7 @@
 * Rotate the roti holder when user command's for butter roti
 
 2.FUNCTION TREE:
-
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/EXPO2_28.png)
 
 3.Functional Clustering.
 ![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/EXPO2_29.png)
