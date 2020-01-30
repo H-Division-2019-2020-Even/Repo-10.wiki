@@ -1,1 +1,1 @@
-Design a semi-automatic catering bot that is able to serve roti in wedding function and other events. The bot should be portable and user-friendly. The bot should work run on a rechargeable battery and able to work for 3 hours continuously. The bot should be made under low budget (Rs 5000)
+Design a semi-automatic user friendly roti serving bot for an upcoming event of size 2 feet, which should work on battery for atleast 3 hours. It should be portable and the cost of project should not exceed more than 5000.
