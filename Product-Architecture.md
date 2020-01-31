@@ -23,7 +23,18 @@
 * 3:Indications.
 * 4:Casing.
 
+5.MORPHOLOGICAL CHART
 
+|SI no.|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
+|------|---------|------|------|------|------|
+|1.|Store Roti|Cylindrical Container|Circular plate|Bamboo cane|Casserolle|
+|2.|Sensing|IR|Proximity|Ultrasonic|Photoelectric|
+|3.|Recieve Data|Remote|Keys|Mobile App|Audio|
+|4.|Moving Roti|Conveyer Belt|Roller Conveyer|Mechanical Arm||   |
+|5.|Store Butter|Container|    |  |  |
+|6.|Apply Butter|Brush|Holes In Container| |  |
+|7.|Alerting|Buzzers|LCD Screen Display|LED Indicator|Speaker|
+|8.|Motor|DC|Servo|Stepper|  | 
 
 
 
