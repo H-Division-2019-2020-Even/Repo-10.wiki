@@ -29,6 +29,29 @@ zume Pizza uses robotics and artificial intelligence to make pizza more quickly.
 
 Briggo is a mini cafe run by robot baristas. Here's how it works: customers order coffee and various coffee-based drinks via app or using tablets at Briggo’s "Coffee Haus" kiosks, where the drinks are made entirely by machine. When orders are ready, it's just a matter of tapping a button, grabbing your beverage and sipping.
 
+
+3.Have u gone through any DIY projects?
+
+. https://youtu.be/lqqrsOzV_V4
+
+
+instructables.com
+
+
+mechatronics.com
+
+
+engineersgarage.com
+
+
+forums.adafruit.com
+
+
+forum.arduino.cc
+
+
+youtube
+
 4. What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
 
 • Main component 
