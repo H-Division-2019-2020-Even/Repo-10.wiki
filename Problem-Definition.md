@@ -24,6 +24,17 @@ Design a semi-automatic user-friendly roti serving bot for an upcoming event of 
 |4.|number of rotis should be served|the machine should serve on roti at a time|
 |5.|materials to be used|materials used to be build,must be non toxic and light weight|
 
+#IDENTIFYING CLIENTS OBJECTIVES
+
+|sl no.|objectives|
+|--|--|
+|1.|the machine should be semi automatic|
+|2.|the machine should be portable|
+|3.|machine should be hygienic|
+|4.|machine should be user friendly|
+
+
+
 
 
 
