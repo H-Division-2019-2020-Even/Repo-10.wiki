@@ -39,8 +39,8 @@
 #CONCEPT SELECTIONS
 #weightage to objectives
 
-|--|--|--|
 |sl no.|objectives|weightage|
+|--|--|--|
 |1.|semi automatic|9|
 |2.|hygienic|8|
 |3.|portability|7|
