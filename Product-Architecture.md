@@ -49,6 +49,8 @@
 ### 5.1 2-D DESIGN
 1.
 ![](https://user-images.githubusercontent.com/59815842/73613426-9836a200-461b-11ea-9d60-eae7624c2caf.jpg)
+
+2.https://github.com/H-Division-2019-2020-Even/Repo-10/commit/d61471278925df83f5fff1dcd340d5080566dbce?short_path=ffe8453#diff-b7fe479d0a4b4fa8eb608bfd904096b5
  
 
 PUGH CHART:
