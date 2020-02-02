@@ -53,12 +53,12 @@
 
 PUGH CHART:
 
-|Objective|concept 1|concept 2|concept 3|concept 4|
-|--|--|--|--|--|
-|Semi automatic|+|Datum|+|+|
-|Hygenic|-|Datum|+|--|
-|Portability|--|Datum|-|-|
-|User friendly|--|Datum|--|+|
-|+score|1|0|2|2|
-|-score|5|0|3|3|
-|Total|-4|0|-1|-1|
+|Objective|Weightage|concept 1|concept 2|concept 3|concept 4|
+|--|--|--|--|--|--|
+|Semi automatic|9|+|Datum|+|+|
+|Hygenic|8|-|Datum|+|--|
+|Portability|7|--|Datum|-|-|
+|User friendly|6|--|Datum|--|+|
+|+score||1|0|2|2|
+|-score||5|0|3|3|
+|Total||-4|0|-1|-1|
