@@ -3,7 +3,7 @@ Design a semi-automatic user-friendly roti serving bot for an upcoming event of 
 
 |Sl no.|Question such as|Requirements|OFC|
 |--|--|--|--|
-|1|What task do you want your robot to perform?|It should serve roti|
+|1|What task do you want your robot to perform?|It should serve roti|F|
 |2|What other features do you want to add?	|It should be user-friendly	|
 |3|Why are you looking for a robot to perform?	|Breakless performance is required	|
 |4|What should be the durability of your product?	|Long time usage is required	|
