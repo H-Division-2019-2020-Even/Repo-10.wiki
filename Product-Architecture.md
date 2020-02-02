@@ -59,4 +59,6 @@ PUGH CHART:
 |Hygenic||Datum|||
 |Portability||Datum|||
 |User friendly||Datum|||
-
+|+score||0|||
+|-score||0|||
+|Total||0|||
