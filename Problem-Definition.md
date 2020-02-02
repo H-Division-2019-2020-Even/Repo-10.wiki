@@ -34,6 +34,7 @@ Design a semi-automatic user-friendly roti serving bot for an upcoming event of 
 |4.|machine should be user friendly|
 
 #IDENTIFYING CONSTRAINTS
+
 |SL NO.|CONSTRAINTS|
 |--|--|
 |1.|Machine should be less weight|
@@ -44,6 +45,7 @@ Design a semi-automatic user-friendly roti serving bot for an upcoming event of 
 |6.|cost of the machine should be within rupees 4000|
 
 #ESTABLISH FUNCTIONS
+
 |SL NO.|FUNCTIONS|
 |--|--|
 |1.|serve the  roti|
