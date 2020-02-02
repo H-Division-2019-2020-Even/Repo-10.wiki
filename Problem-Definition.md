@@ -14,7 +14,8 @@ Design a semi-automatic user-friendly roti serving bot for an upcoming event of 
 |9|How many minutes do you want the robot to perform?	|Robot should perform at least 3 hours	|
 |10|Should your robot be mobile or standstill?	|It should be a standstill
 
-(O-Objectives, F-Functions, C-Constraints)
+#BASIC SURVEY AND REQUIREMENTS
+|sl no.| Observations from surveys | Requirements |
 
 
 
@@ -34,6 +35,7 @@ Design a user-friendly robot that serves roti in functions as a wedding. The rob
 3. The robot should work for at least 3 hours.
  Problem definition version 1.2
 For an upcoming wedding event, there is a need for catering bot that serves roti,which should be durable,userfriendly and made up of ligh materials
+
 
 
 
