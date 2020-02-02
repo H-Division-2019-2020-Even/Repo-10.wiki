@@ -31,10 +31,10 @@
 |2.|Sensing|IR|Proximity|Ultrasonic|Photoelectric|
 |3.|Recieve Data|Remote|Keys|Mobile App|Audio|
 |4.|Moving Roti|Conveyer Belt|Roller Conveyer|Mechanical Arm||   |
-|5.|Store Butter|Container|    |  |  |
-|6.|Apply Butter|Brush|Holes In Container| |  |
+|5.|Store Butter|Container|  conical container  | rectangular container |  |
+|6.|Apply Butter|Brush|Holes In Container|rotatory belt |rotatory disc  |
 |7.|Alerting|Buzzers|LCD Screen Display|LED Indicator|Speaker|
-|8.|Motor|DC|Servo|Stepper|  | 
+|8.|Motor|DC|Servo|Stepper| PMDC motor | 
 
 **#CONCEPT SELECTIONS**
 **#weightage to objectives**
