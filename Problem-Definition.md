@@ -15,7 +15,9 @@ Design a semi-automatic user-friendly roti serving bot for an upcoming event of 
 |10|Should your robot be mobile or standstill?	|It should be a standstill
 
 #BASIC SURVEY AND REQUIREMENTS
+
 |sl no.| Observations from surveys | Requirements |
+|--|--|--|
 
 
 
