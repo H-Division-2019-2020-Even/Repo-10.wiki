@@ -14,7 +14,7 @@ Design a semi-automatic user-friendly roti serving bot for an upcoming event of 
 |9|How many minutes do you want the robot to perform?	|Robot should perform at least 3 hours	|C|
 |10|Should your robot be mobile or standstill?	|It should be a standstill|O|
 
-#BASIC SURVEY AND REQUIREMENTS
+**#BASIC SURVEY AND REQUIREMENTS**
 
 |sl no.| Observations from surveys | Requirements |
 |--|--|--|
@@ -24,7 +24,7 @@ Design a semi-automatic user-friendly roti serving bot for an upcoming event of 
 |4.|number of rotis should be served|the machine should serve on roti at a time|
 |5.|materials to be used|materials used to be build,must be non toxic and light weight|
 
-#IDENTIFYING CLIENTS OBJECTIVES
+**#IDENTIFYING CLIENTS OBJECTIVES**
 
 |sl no.|objectives|
 |--|--|
@@ -33,7 +33,7 @@ Design a semi-automatic user-friendly roti serving bot for an upcoming event of 
 |3.|machine should be hygienic|
 |4.|machine should be user friendly|
 
-#IDENTIFYING CONSTRAINTS
+**#IDENTIFYING CONSTRAINTS**
 
 |SL NO.|CONSTRAINTS|
 |--|--|
@@ -44,7 +44,7 @@ Design a semi-automatic user-friendly roti serving bot for an upcoming event of 
 |5.|it should be made up of non toxic material|
 |6.|cost of the machine should be within rupees 4000|
 
-#ESTABLISH FUNCTIONS
+**#ESTABLISH FUNCTIONS**
 
 |SL NO.|FUNCTIONS|
 |--|--|
@@ -55,11 +55,11 @@ Design a semi-automatic user-friendly roti serving bot for an upcoming event of 
 
 Based on the information gathered through interaction with client , initial survey and completing phase 1.1 the problem definition is formulated as follows
  
-Objectives
+**Objectives**
 
 Design a user-friendly robot that serves roti in functions as a wedding. The robot should be made up of lightweight materials so that it is easy to handle and it must be durable.
 
-1.2 Identify Constraints 
+**1.2 Identify Constraints **
 1. The cost should not exceed Rs 4000.
 2. Robot construction should be done within 90 days.
 3. The robot should work for at least 3 hours.
