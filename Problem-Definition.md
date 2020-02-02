@@ -35,13 +35,6 @@ Design a semi-automatic user-friendly roti serving bot for an upcoming event of 
 
 
 
-
-
-
-|Objectives|Affordable|Durable|Ease of use|||||
-|--|--|--|--|--|--|--|--|
-|	
-
 Based on the information gathered through interaction with client , initial survey and completing phase 1.1 the problem definition is formulated as follows
  
 Objectives
