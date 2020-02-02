@@ -14,6 +14,7 @@
 **2.FUNCTION TREE:**
 ![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/EXPO2_28.png)
 
+
 3.Functional Clustering.
 ![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/EXPO2_29.png)
 
@@ -47,13 +48,16 @@
 |4.|user friendly|6|
 
 ### 5.1 2-D DESIGN
-1.
+**1. Design 1**
 ![](https://user-images.githubusercontent.com/59815842/73613426-9836a200-461b-11ea-9d60-eae7624c2caf.jpg)
 
-2.
+**2. Design 2**
 ![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/IMG_20200203_012315.jpg )
-3.
+**3. Design 3 **
 ![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/IMG_20200203_010809.jpg)
+**4. Design 4**
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/IMG_20200203_005759.jpg)
+
 
 PUGH CHART:
 
