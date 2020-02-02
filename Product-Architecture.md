@@ -52,6 +52,8 @@
 
 2.
 ![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/IMG_20200203_012315.jpg )
+3.
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/IMG_20200203_010809.jpg)
 
 PUGH CHART:
 
