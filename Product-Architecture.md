@@ -1,4 +1,4 @@
-1. ESTABLISH FUNCTIONS:
+**1. ESTABLISH FUNCTIONS:**
 * Store roti
 * Sense plate
 * Receive data
@@ -11,19 +11,19 @@
 * Dispense butter
 * Rotate the roti holder when user command's for butter roti
 
-2.FUNCTION TREE:
+**2.FUNCTION TREE:**
 ![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/EXPO2_28.png)
 
 3.Functional Clustering.
 ![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/EXPO2_29.png)
 
-4.SUB SYSTEMS IDENTIFIED:
+**4.SUB SYSTEMS IDENTIFIED:**
 * 1:Roti handling unit.
 * 2:Butter handling unit.
 * 3:Indications.
 * 4:Casing.
 
-5.MORPHOLOGICAL CHART
+**5.MORPHOLOGICAL CHART**
 
 |SI no.|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |------|---------|------|------|------|------|
@@ -36,8 +36,8 @@
 |7.|Alerting|Buzzers|LCD Screen Display|LED Indicator|Speaker|
 |8.|Motor|DC|Servo|Stepper|  | 
 
-#CONCEPT SELECTIONS
-#weightage to objectives
+**#CONCEPT SELECTIONS**
+**#weightage to objectives**
 
 |sl no.|objectives|weightage|
 |--|--|--|
