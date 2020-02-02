@@ -33,6 +33,22 @@ Design a semi-automatic user-friendly roti serving bot for an upcoming event of 
 |3.|machine should be hygienic|
 |4.|machine should be user friendly|
 
+#IDENTIFYING CONSTRAINTS
+|SL NO.|CONSTRAINTS|
+|--|--|
+|1.|Machine should be less weight|
+|2.|dimensions should be 2 cubic feet|
+|3.|machine should serve atleast one roti at a time|
+|4.|machine should work for atleast 3 hours|
+|5.|it should be made up of non toxic material|
+|6.|cost of the machine should be within rupees 4000|
+
+#ESTABLISH FUNCTIONS
+|SL NO.|FUNCTIONS|
+|--|--|
+|1.|serve the  roti|
+
+
 
 
 Based on the information gathered through interaction with client , initial survey and completing phase 1.1 the problem definition is formulated as follows
