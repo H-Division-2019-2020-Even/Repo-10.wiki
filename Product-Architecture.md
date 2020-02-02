@@ -36,5 +36,15 @@
 |7.|Alerting|Buzzers|LCD Screen Display|LED Indicator|Speaker|
 |8.|Motor|DC|Servo|Stepper|  | 
 
+#CONCEPT SELECTIONS
+#weightage to objectives
+
+|--|--|--|
+|sl no.|objectives|weightage|
+|1.|semi automatic|9|
+|2.|hygienic|8|
+|3.|portability|7|
+|4.|user friendly|6|
+
 
 
