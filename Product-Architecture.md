@@ -56,9 +56,9 @@ PUGH CHART:
 |Objective|Weightage|concept 1|concept 2|concept 3|concept 4|
 |--|--|--|--|--|--|
 |Semi automatic|9|+|Datum|+|+|
-|Hygenic|8|-|Datum|+|--|
+|Hygenic|8|-|Datum|0|--|
 |Portability|7|--|Datum|-|-|
 |User friendly|6|--|Datum|--|+|
-|+score||1|0|2|2|
-|-score||5|0|3|3|
-|Total||-4|0|-1|-1|
+|+score||9|0|9|15|
+|-score||34|0|19|23|
+|Total||-25|0|-10|-8|
