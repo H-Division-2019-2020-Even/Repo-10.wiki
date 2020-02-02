@@ -48,6 +48,6 @@
 
 ### 5.1 2-D DESIGN
 1.
-
+![design 1](![IMG-20200203-WA0001](https://user-images.githubusercontent.com/59815842/73613426-9836a200-461b-11ea-9d60-eae7624c2caf.jpg))
 
 
