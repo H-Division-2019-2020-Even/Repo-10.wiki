@@ -4,15 +4,15 @@ Design a semi-automatic user-friendly roti serving bot for an upcoming event of 
 |Sl no.|Question such as|Requirements|OFC|
 |--|--|--|--|
 |1|What task do you want your robot to perform?|It should serve roti|F|
-|2|What other features do you want to add?	|It should be user-friendly	|
-|3|Why are you looking for a robot to perform?	|Breakless performance is required	|
-|4|What should be the durability of your product?	|Long time usage is required	|
-|5|What should be the size of the robot?	|It should be portable and compact	|
-|6|What material to be used to build the robot?	|Materials with lightweight should be used	|
-|7|In how many days should the robot get ready?	|within 45 days it should be completed	|
-|8|What should be the price?	|price should not exceed Rs 4000|
-|9|How many minutes do you want the robot to perform?	|Robot should perform at least 3 hours	|
-|10|Should your robot be mobile or standstill?	|It should be a standstill
+|2|What other features do you want to add?	|It should be user-friendly	|O|
+|3|Why are you looking for a robot to perform?	|Breakless performance is required	|O|
+|4|What should be the durability of your product?	|Long time usage is required	|O|
+|5|What should be the size of the robot?	|It should be portable and compact	|O|
+|6|What material to be used to build the robot?	|Materials with lightweight should be used	|O|
+|7|In how many days should the robot get ready?	|within 45 days it should be completed	|C|
+|8|What should be the price?	|price should not exceed Rs 4000|C|
+|9|How many minutes do you want the robot to perform?	|Robot should perform at least 3 hours	|C|
+|10|Should your robot be mobile or standstill?	|It should be a standstill|O|
 
 #BASIC SURVEY AND REQUIREMENTS
 
