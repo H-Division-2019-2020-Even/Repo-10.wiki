@@ -18,6 +18,12 @@ Design a semi-automatic user-friendly roti serving bot for an upcoming event of 
 
 |sl no.| Observations from surveys | Requirements |
 |--|--|--|
+|1.|Weight of the machine|it should be easy to carry and transportable|
+|2.|Number of operations|the machine should be work for at least three hours|
+|3.|cost|machine should be built with minimum budget|
+|4.|number of rotis should be served|the machine should serve on roti at a time|
+|5.|materials to be used|materials used to be build,must be non toxic and light weight|
+
 
 
 
