@@ -55,8 +55,8 @@ PUGH CHART:
 
 |Objective|concept 1|concept 2|concept 3|concept 4|
 |--|--|--|--|--|
-|Semi automatic|
-|Hygenic|
-|Portability|
-|User friendly|
+|Semi automatic||Datum|||
+|Hygenic||Datum|||
+|Portability||Datum|||
+|User friendly||Datum|||
 
