@@ -63,34 +63,34 @@ PUGH CHART:
 
 |Objective|Weightage|concept 1|concept 2|concept 3|concept 4|
 |--|--|--|--|--|--|
-|Semi automatic|9|+|Datum|+|+|
-|Hygenic|8|-|Datum|0|--|
-|Portability|7|--|Datum|-|-|
-|User friendly|6|--|Datum|--|+|
-|+score||9|0|9|15|
-|-score||34|0|19|23|
-|Total||-25|0|-10|-8|
+|Semi automatic|9|0|Datum|0|0|
+|Hygenic|8|-|Datum|--|--|
+|Portability|7|--|Datum|--|--|
+|User friendly|6|0|Datum|0|0|
+|+score||0|0|0|0|
+|-score||22|0|30|30|
+|Total||-22|0|-30|-30|
 
-Justification
+**Justification**
 
 |Concepts|Objective|Score Given|Justification|
 |--|--|--|--|
-|Concept 1|User friendly|||
-||Semi automatic|||
-||Portability|||
-||Hygenic|||
+|Concept 1|User friendly|0|Easy to use|
+||Semi automatic|0|Depends upon user input|
+||Portability|--|Portable but not efficient|
+||Hygenic|-|Less hygiene compared to other designs|
 |Concept 2|User friendly|Datum|Easy to use|
 ||Semi automatic|Datum|It depends mostly on user input|
 ||Portability|Datum|Easy to carry,just a single container|
 ||Hygenic|Datum|It is a closed container so it stay clean and away from outer dust|
-|Concept 3|User friendly||Simple user interface|
-||Semi automatic||Depends upon user input|
-||Portability||Less stable due to declined rollers|
-||Hygenic||Less hygiene due to rollers|
-|Concept 4|User friendly||Easy to use|
-||Semi automatic||Depends upon user input|
-||Portability||Requires extra space to install conveyer belt|
-||Hygenic||Less hygiene because of conveyer belt|
+|Concept 3|User friendly|0|Simple user interface|
+||Semi automatic|0|Depends upon user input|
+||Portability|--|Less stable due to declined rollers|
+||Hygenic|--|Less hygiene due to rollers|
+|Concept 4|User friendly|0|Easy to use|
+||Semi automatic|0|Depends upon user input|
+||Portability|--|Requires extra space to install conveyer belt|
+||Hygenic|--|Less hygiene because of conveyer belt|
 
 
 **Selected Design**
