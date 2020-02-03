@@ -77,8 +77,8 @@ PUGH CHART:
 |--|--|--|--|
 |Concept 1|User friendly|0|Easy to use|
 ||Semi automatic|0|Depends upon user input|
-||Portability|--|Portable but not efficient|
-||Hygenic|-|Less hygiene compared to other designs|
+||Portability|--|Requires extra space to install conveyer belt|
+||Hygenic|-|Less hygiene because of conveyer belt|
 |Concept 2|User friendly|Datum|Easy to use|
 ||Semi automatic|Datum|It depends mostly on user input|
 ||Portability|Datum|Easy to carry,just a single container|
@@ -89,7 +89,7 @@ PUGH CHART:
 ||Hygenic|--|Less hygiene due to rollers|
 |Concept 4|User friendly|0|Easy to use|
 ||Semi automatic|0|Depends upon user input|
-||Portability|--|Requires extra space to install conveyer belt|
+||Portability|--|portable but not efficient as compared to others|
 ||Hygenic|--|Less hygiene because of conveyer belt|
 
 
