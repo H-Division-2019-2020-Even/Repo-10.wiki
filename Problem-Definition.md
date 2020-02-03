@@ -1,4 +1,4 @@
-Design a semi-automatic user-friendly roti serving bot for an upcoming event of size 2 feet, which should work on battery for at least 3 hours. It should be portable and the cost of the project should not exceed more than 5000.
+Design a semi-automatic user-friendly roti serving bot for an upcoming event of size 2 feet, which should work on battery for at least 3 hours. It should be portable and the cost of the project should not exceed more than 4000.
 
 
 |Sl no.|Question such as|Requirements|OFC|
