@@ -31,7 +31,7 @@
 |1.|Store Roti|Cylindrical Container|Circular plate|Bamboo cane|Casserolle|
 |2.|Sensing|IR|Proximity|Ultrasonic|Photoelectric|
 |3.|Recieve Data|Remote|Keys|Mobile App|Audio|
-|4.|Moving Roti|Conveyer Belt|Roller Conveyer|Mechanical Arm||   |
+|4.|Moving Roti|Conveyer Belt|Roller Conveyer|Mechanical Arm|Screw mechanism/Gears|   |
 |5.|Store Butter|Container|  conical container  | rectangular container |  |
 |6.|Apply Butter|Brush|Holes In Container|rotatory belt |rotatory disc  |
 |7.|Alerting|Buzzers|LCD Screen Display|LED Indicator|Speaker|
@@ -70,3 +70,26 @@ PUGH CHART:
 |+score||9|0|9|15|
 |-score||34|0|19|23|
 |Total||-25|0|-10|-8|
+
+Justification
+
+|Concepts|Objective|Score Given|Justification|
+|--|--|--|--|
+|Concept 1|User friendly|||
+||Semi automatic|||
+||Portability|||
+||Hygenic|||
+|Concept 2|User friendly|Datum|Easy to use|
+||Semi automatic|Datum|It depends mostly on user input|
+||Portability|Datum|Easy to carry,just a single container|
+||Hygenic|Datum|It is a closed container so it stay clean and away from outer dust|
+|Concept 3|User friendly||Simple user interface|
+||Semi automatic||Depends upon user input|
+||Portability||Less stable due to declined rollers|
+||Hygenic||Less hygiene due to rollers|
+|Concept 4|User friendly||Easy to use|
+||Semi automatic||Depends upon user input|
+||Portability||Requires extra space to install conveyer belt|
+||Hygenic||Less hygiene because of conveyer belt|
+
+
