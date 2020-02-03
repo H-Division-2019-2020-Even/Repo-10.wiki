@@ -93,3 +93,6 @@ Justification
 ||Hygenic||Less hygiene because of conveyer belt|
 
 
+**Selected Design**
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/IMG_20200203_012315.jpg)
+
