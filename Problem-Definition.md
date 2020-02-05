@@ -1,6 +1,8 @@
 NEED STATEMENT:
 * Annapurna catering services wants semiautomatic food catering bot for a wedding function due to shortage of labours.
 
+## QUESTION AND ANSWERS:
+
 |Sl no.|Question such as|Requirements|OFC|
 |--|--|--|--|
 |1|What task do you want your robot to perform?|It should serve roti|F|
