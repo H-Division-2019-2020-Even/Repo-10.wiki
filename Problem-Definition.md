@@ -1,5 +1,5 @@
-Design a semi-automatic user-friendly roti serving bot for an upcoming event of size 2 feet, which should work on electricity continuously for at least 3 hours. It should be portable and the cost of the project should not exceed more than 4000.
-
+NEED STATEMENT:
+* Annapurna catering services wants semiautomatic food catering bot for a wedding function due to shortage of labours.
 
 |Sl no.|Question such as|Requirements|OFC|
 |--|--|--|--|
@@ -13,6 +13,10 @@ Design a semi-automatic user-friendly roti serving bot for an upcoming event of 
 |8|What should be the price?	|price should not exceed Rs 4000|C|
 |9|How many minutes do you want the robot to perform?	|Robot should perform at least 3 hours	|C|
 |10|Should your robot be mobile or standstill?	|It should be a standstill|O|
+|11|Do u want to keep an option for butter roti?|Yes|F|
+|12|How many rotis do you want to be served at a time|One at a time|F|
+
+
 
 **#BASIC SURVEY AND REQUIREMENTS**
 
@@ -33,6 +37,10 @@ Design a semi-automatic user-friendly roti serving bot for an upcoming event of 
 |3.|machine should be hygienic|
 |4.|machine should be user friendly|
 
+##Problem definition version 1.1
+
+Design  a semi automatic user friendly catering bot ,it should be portable and hygienic.
+
 **#IDENTIFYING CONSTRAINTS**
 
 |SL NO.|CONSTRAINTS|
@@ -44,27 +52,21 @@ Design a semi-automatic user-friendly roti serving bot for an upcoming event of 
 |5.|it should be made up of nontoxic material|
 |6.|cost of the machine should be within rupees 4000|
 
+#Problem definition version 1.2
+
+
+Design a semi automatic catering bot machine which is able to do accurate and hygienic serving process,it should be portable and user friendly.Machine must not exceed the volume of 2 cubic feet,should be able to serve one roti at a time,budget to build should not exceed Rs 4000 and should work for continuously 3 Hrs
+
 **#ESTABLISH FUNCTIONS**
 
 |SL NO.|FUNCTIONS|
 |--|--|
-|1.|serve the roti|
+|1.|Serve the roti|
+|2.|Apply butter on the roti when user demands|
 
+#Problem definition version 1.3 
 
-
-
-Based on the information gathered through interaction with a client , the initial survey and completing phase 1.1 the problem definition is formulated as follows
- 
-**Objectives**
-
-Design a user-friendly robot that serves roti in functions as a wedding. The robot should be made up of lightweight materials so that it is easy to handle and it must be durable.
-
-**1.2 Identify Constraints **
-1. The cost should not exceed Rs 4000.
-2. Robot construction should be done within 90 days.
-3. The robot should work for at least 3 hours.
- Problem definition version 1.2
-For an upcoming wedding event, there is a need for catering bot that serves roti, which should be durable, userfriendly and made up of light materials
+Design a semi automatic catering bot machine which is able to do accurate and hygienic serving process,it should be portable and user friendly.Machine must not exceed the volume of 2 cubic feet,should be able to serve one roti at a time,budget to build should not exceed Rs 4000 and should work for continuously 3 Hrs.Machine should indicate user after serving process is completed and should serve only one roti at a time and apply butter only if user demands.
 
 
 
