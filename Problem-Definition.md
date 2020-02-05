@@ -63,6 +63,7 @@ Design a semi automatic catering bot machine which is able to do accurate and hy
 |--|--|
 |1.|Serve the roti|
 |2.|Apply butter on the roti when user demands|
+|3.|Rotis to be served at a time|
 
 #Problem definition version 1.3 
 
