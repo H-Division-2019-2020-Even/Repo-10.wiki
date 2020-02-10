@@ -29,13 +29,13 @@
 |SI no.|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |------|---------|------|------|------|------|
 |1.|Store Roti|Cylindrical Container|Circular plate|Bamboo cane|Casserolle|
-|2.|Sensing|IR|Proximity|Ultrasonic|Photoelectric|
+|2.|Sensing roti/plate|IR|Proximity|Ultrasonic|Photoelectric|
 |3.|Recieve Data|Remote|Keys|Mobile App|Audio|
 |4.|Moving Roti|Conveyer Belt|Roller Conveyer|Mechanical Arm|Screw mechanism/Gears|   |
 |5.|Store Butter|Container|  conical container  | rectangular container |  |
 |6.|Apply Butter|Brush|Holes In Container|rotatory belt |rotatory disc  |
-|7.|Alerting|Buzzers|LCD Screen Display|LED Indicator|Speaker|
-|8.|Motor|DC|Servo|Stepper| PMDC motor | 
+|7.|idications|Buzzers|LCD Screen Display|LED Indicator|Speaker|
+
 
 **#CONCEPT SELECTIONS**
 **#weightage to objectives**
