@@ -26,15 +26,7 @@
 
 **5.MORPHOLOGICAL CHART**
 
-|SI no.|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
-|------|---------|------|------|------|------|
-|1.|Store Roti|Cylindrical Container|Circular plate|Bamboo cane|Casserolle|
-|2.|Sensing roti/plate|IR|Proximity|Ultrasonic|Photoelectric|
-|3.|Recieve Data|Remote|Keys|Mobile App|Audio|
-|4.|Moving Roti|Conveyer Belt|Roller Conveyer|Mechanical Arm|Screw mechanism/Gears|   |
-|5.|Store Butter|Container|  conical container  | rectangular container |  |
-|6.|Apply Butter|Brush|Holes In Container|rotatory belt |rotatory disc  |
-|7.|idications|Buzzers|LCD Screen Display|LED Indicator|Speaker|
+
 
 
 **#CONCEPT SELECTIONS**
@@ -49,14 +41,7 @@
 
 ### 5.1 2-D DESIGN
 **1. Design 1**
-![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/IMG_20200203_005759.jpg)
 
-**2. Design 2**
-![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/IMG_20200203_012315.jpg )
-**3. Design 3 **
-![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/IMG_20200203_010809.jpg)
-**4. Design 4**
-![](https://user-images.githubusercontent.com/59815842/73613426-9836a200-461b-11ea-9d60-eae7624c2caf.jpg)
 
 
 PUGH CHART:
@@ -94,5 +79,5 @@ PUGH CHART:
 
 
 **Selected Design**
-![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/IMG_20200203_012315.jpg)
+
 
