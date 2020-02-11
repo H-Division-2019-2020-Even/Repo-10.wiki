@@ -25,8 +25,7 @@
 * 4:Casing.
 
 **5.MORPHOLOGICAL CHART**
-
-
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/%2Corh2.png)
 
 
 
