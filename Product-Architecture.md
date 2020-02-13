@@ -39,10 +39,14 @@
 |3.|portability|7|
 |4.|user friendly|6|
 
-### 5.1 2-D DESIGN
-**1.DESIGN 1:
+##  5.1 2-D DESIGN
+### 1.DESIGN 1:
 
 ![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/finaldesing.jpeg)
+
+### 4.DESIGN 4:
+
+![IMG-20200213-WA0023](https://user-images.githubusercontent.com/59815842/74407566-43cfc580-4e58-11ea-9bdd-3bb88a62a4fd.jpg)
 
 
 
