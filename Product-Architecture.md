@@ -57,13 +57,13 @@ PUGH CHART:
 
 |Objective|Weightage|concept 1|concept 2|concept 3|concept 4|
 |--|--|--|--|--|--|
-|Semi automatic|9|0|Datum|0|0|
-|Hygenic|8|-|Datum|--|--|
-|Portability|7|--|Datum|--|--|
-|User friendly|6|0|Datum|0|0|
+|Semi automatic|Datum|0||0|0|
+|Hygenic|datum|-||--|--|
+|Portability|datum|--||--|--|
+|User friendly|datum|0||0|0|
 |+score||0|0|0|0|
-|-score||22|0|30|30|
-|Total||-22|0|-30|-30|
+|-score||0|0|30|30|
+|Total||0|0|-30|-30|
 
 **Justification**
 
@@ -88,5 +88,8 @@ PUGH CHART:
 
 
 **Selected Design**
+
+
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/finaldesing.jpeg)
 
 
