@@ -46,6 +46,8 @@
 
 Design 2
 ![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/IMG_20200213_131925.jpg)
+### DESIGN 3
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/IMG-20200216-WA0004.jpg)
 
 ### 4.DESIGN 4:
 
