@@ -48,5 +48,9 @@ Roll.no:846
 
 Roti Storing Unit
 
+### 3.1 3-D model
+![Part1](https://user-images.githubusercontent.com/59815842/74906448-1b574680-53d7-11ea-8a7c-920796408518.jpg)
+
+### 3.2 Flow Chart
 
 
