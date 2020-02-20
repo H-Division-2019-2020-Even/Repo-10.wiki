@@ -53,4 +53,5 @@ Roti Storing Unit
 
 ### 3.2 Flow Chart
 
+![WhatsApp Image 2020-02-20 at 11 40 34 AM](https://user-images.githubusercontent.com/59815842/74906584-738e4880-53d7-11ea-8b7c-ec1a091339ed.jpeg)
 
