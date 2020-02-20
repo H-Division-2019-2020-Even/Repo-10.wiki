@@ -28,7 +28,9 @@ Flow Chart:
  Butter Handling Unit
 
 
-Circuit Diagram:
+**Circuit Diagram:**
+
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(8).png)
 
 
 
@@ -37,8 +39,7 @@ Circuit Diagram:
 
 
 
-
-Flow Chart:
+**Flow Chart:**
 
 ![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(6).png)
 
