@@ -6,19 +6,23 @@
  
  Roti Dispensing unit
 
-3D MODEL:
+1.3D MODEL:
 
 ![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/mehar3d.png)
 
-Circuit diagram:
+2.CIRCUIT DIAGRAM:
 ![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/meharcircuit.png)
 
-Flow Chart:
+3.FLOW CHART:
 
 
 
 
 ![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/finalflowchart.jpg)
+
+4.BILL OF MATERIALS:
+
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/meharbom_01.png)
 
 
 2.Amit S Godikar
