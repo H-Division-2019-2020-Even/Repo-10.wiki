@@ -73,7 +73,7 @@ PUGH CHART:
 |--|--|--|--|
 |Concept 1|User friendly|Datum|Easy to use|
 ||Semi automatic|Datum|Depends upon user input|
-||Portability|--|Easy to carry and they can easily detach|
+||Portability|Datum|Easy to carry and they can easily detach|
 ||Hygenic|Datum|Hygenic|
 |Concept 2|User friendly|0|Easy to use|
 ||Semi automatic|0|It depends mostly on user input|
