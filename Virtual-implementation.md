@@ -39,10 +39,21 @@
 
 
 
+
+
 **Flow Chart:**
 
 ![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(6).png)
+
+
+**Bill of Materials**
+
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/WhatsApp%20Image%202020-02-20%20at%2011.31.01%20AM.jpeg)
+
+
+
 ### 3.Sharan Hidaduggi
+
 
 Roll.no:846
 
