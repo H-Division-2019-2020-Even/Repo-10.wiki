@@ -110,3 +110,7 @@ FLOW CHART:
 BILL OF MATERIALS:
 ![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/finalbom.png)
 
+MOTOR SIZING AND BATTERY SIZING:
+
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/motorsizing.png)
+
