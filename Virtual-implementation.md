@@ -72,3 +72,10 @@ Roti Storing Unit
 ### 3.4 circuit diagram
 ![circuit ](https://user-images.githubusercontent.com/59815842/74910524-b6a0e980-53e0-11ea-96b8-50740b97f4a5.png)
 
+FINAL INTEGRATION:
+
+CIRCUIT DIAGRAM:
+
+FLOW CHART:
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/team10flowchart.jpg)
+
