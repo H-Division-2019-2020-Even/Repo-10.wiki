@@ -74,6 +74,31 @@ Roti Storing Unit
 
 FINAL INTEGRATION:
 
+
+3D Model Integration
+
+
+
+
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(15).png)
+
+
+
+
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(16).png)
+
+
+
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(17).png)
+
+
+
+
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(18).png)
+
+
+
+
 CIRCUIT DIAGRAM:
 
 
