@@ -57,34 +57,34 @@ Design 2
 
 PUGH CHART:
 
-|Objective|Weightage|concept 1|concept 2|concept 3|concept 4|
+|Objective|weightage|concept 1|concept 2|concept 3|concept 4|
 |--|--|--|--|--|--|
-|Semi automatic|Datum|0||0|0|
-|Hygenic|datum|-||--|--|
-|Portability|datum|--||--|--|
-|User friendly|datum|0||0|0|
-|+score||0|0|0|0|
-|-score||0|0|30|30|
-|Total||0|0|-30|-30|
+|Semi automatic|9|+|Datum|+|+|+|
+|Hygenic|8|+|Datum|+|-|
+|Portability|7|++|Datum|-|--|+|
+|User friendly|6|+|Datum|--|0|-|
+|+score||37|0|17|9|
+|-score||0|0|19|22|
+|Total||37|0|-2|-13|
 
 **Justification**
 
 |Concepts|Objective|Score Given|Justification|
 |--|--|--|--|
-|Concept 1|User friendly|Datum|Easy to use|
-||Semi automatic|Datum|Depends upon user input|
-||Portability|Datum|Easy to carry and they can easily detach|
-||Hygenic|Datum|Hygenic|
-|Concept 2|User friendly|0|Easy to use|
-||Semi automatic|0|It depends mostly on user input|
-||Portability|0|Easy to carry,just a single container|
-||Hygenic|0|It is a closed container so it stay clean and away from outer dust|
-|Concept 3|User friendly|0|Simple user interface|
-||Semi automatic|0|Depends upon user input|
-||Portability|--|Less stable due to declined rollers|
-||Hygenic|--|Less hygiene due to rollers|
+|Concept 1|User friendly|+|Easy to use|
+||Semi automatic|+|Depends upon user input|
+||Portability|++|Easy to carry and they can easily detach|
+||Hygenic|+|Hygenic|
+|Concept 2|User friendly|datum|Easy to use|
+||Semi automatic|datum|It depends mostly on user input|
+||Portability|datum|Easy to carry,just a single container|
+||Hygenic|datum|It is a closed container so it stay clean and away from outer dust|
+|Concept 3|User friendly|--|Simple user interface|
+||Semi automatic|+|Depends upon user input|
+||Portability|-|Less stable due to declined rollers|
+||Hygenic|+|Less hygiene due to rollers|
 |Concept 4|User friendly|0|Easy to use|
-||Semi automatic|0|Depends upon user input|
+||Semi automatic|+|Depends upon user input|
 ||Portability|--|portable but not efficient as compared to others|
 ||Hygenic|--|Less hygiene because of conveyer belt|
 
