@@ -106,7 +106,9 @@ CIRCUIT DIAGRAM:
 
 
 FLOW CHART:
-![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/finalflowchart2.jpg)
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/team10flow.jpg)
+
+MOBILE APP:
 
 
 BILL OF MATERIALS:
