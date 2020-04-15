@@ -42,7 +42,7 @@
 ##  5.1 2-D DESIGN
 ### 1.DESIGN 1:
 
-![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/finaldesing.jpeg)
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/mehar_desing.jpeg)
 
 Design 2
 ![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/IMG_20200213_131925.jpg)
@@ -92,6 +92,6 @@ PUGH CHART:
 **Selected Design**
 
 
-![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/finaldesing.jpeg)
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/mehar_desing.jpeg)
 
 
