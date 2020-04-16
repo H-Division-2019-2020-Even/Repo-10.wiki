@@ -32,6 +32,13 @@
  Butter Handling Unit
 
 
+
+**3D MODEL**
+
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(31).png)
+
+
+
 **Circuit Diagram:**
 
 ![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(8).png)
