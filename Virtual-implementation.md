@@ -127,7 +127,7 @@ BILL OF MATERIALS:
 
 FUNCTION SPECIFICATIONS:
 
-![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/functions.png)
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/nivedita_01.png)
 
 MOTOR SIZING AND BATTERY SIZING:
 
