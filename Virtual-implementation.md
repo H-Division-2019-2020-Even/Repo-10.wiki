@@ -37,7 +37,16 @@
 
 **3D MODEL**
 
-![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(31).png)
+**TOP VIEW**
+
+
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(43).png)
+
+**ANGLE VIEW**
+
+
+
+![](https://github.com/H-Division-2019-2020-Even/Repo-10/blob/master/Screenshot%20(43).png)
 
 
 
